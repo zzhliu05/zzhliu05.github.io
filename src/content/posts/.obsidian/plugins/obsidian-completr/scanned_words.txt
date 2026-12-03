@@ -106,6 +106,7 @@ trivial
 theorm
 take
 tMoTe
+tBG
 description
 draft
 dots
@@ -1298,6 +1299,7 @@ hom
 higher
 hgh
 homeo
+hBN
 mathbb
 mathcal
 make

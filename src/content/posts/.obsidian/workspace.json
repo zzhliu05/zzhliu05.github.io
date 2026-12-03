@@ -8,133 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "2fce8100a0f9d00c",
+            "id": "f63bf4aad86f3a24",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Algebraic_Bethe.md",
+                "file": "FEI.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Algebraic_Bethe"
-            }
-          },
-          {
-            "id": "39ed56458154df71",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "classical-dyson.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "classical-dyson"
-            }
-          },
-          {
-            "id": "dfb7d0585ee070c5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "RL_2.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "RL_2"
-            }
-          },
-          {
-            "id": "879e169979aacfb3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "RL_4.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "RL_4"
-            }
-          },
-          {
-            "id": "1e6b66bc107015f7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "pier_wave.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "pier_wave"
-            }
-          },
-          {
-            "id": "0dfaf2d419e9c083",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "费米液体.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "费米液体"
-            }
-          },
-          {
-            "id": "0a316b1984d1b396",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "11.13.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "11.13"
-            }
-          },
-          {
-            "id": "84d0d43cc190b3da",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Spontanuous Magnetization of 2d Ising Model.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Spontanuous Magnetization of 2d Ising Model"
-            }
-          },
-          {
-            "id": "4c5eab751ec5bf1f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2026-11-19.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026-11-19"
+              "title": "FEI"
             }
           }
-        ],
-        "currentTab": 8
+        ]
       }
     ],
     "direction": "vertical"
@@ -314,11 +201,19 @@
       "workspaces:管理工作区布局": false
     }
   },
-  "active": "4c5eab751ec5bf1f",
+  "active": "f63bf4aad86f3a24",
   "lastOpenFiles": [
-    "Spontanuous Magnetization of 2d Ising Model.md",
-    "2026-11-19.md",
     "11.13.md",
+    "Spontanuous Magnetization of 2d Ising Model.md",
+    "费米液体.md",
+    "pier_wave.md",
+    "RL_4.md",
+    "RL_2.md",
+    "classical-dyson.md",
+    "Algebraic_Bethe.md",
+    "FEI.md",
+    "2026-11-19.md",
+    "big_pie.md",
     "RL_1.md",
     "Characteristic Classes.md",
     "cs267_1.md",
@@ -326,22 +221,14 @@
     "dimn-rigid.md",
     "Quant.md",
     "Perron_Frobenius.md",
-    "费米液体.md",
-    "pier_wave.md",
     "Bose-Ramanujan.md",
-    "RL_4.md",
-    "RL_2.md",
     "Yoneda_lemma.md",
     "lie-algebra-1.md",
-    "Algebraic_Bethe.md",
     "template/template.md",
     "radiation.md",
     "differential_topology.md",
     "gp_rep.md",
-    "classical-dyson.md",
     "Fokker-Plank.md",
-    "Integral_ring_extension.md",
-    "hopf-fiber.md",
     "未命名 1",
     "未命名",
     "未命名.canvas",
